@@ -201,6 +201,16 @@
         "drug_flags"
       ],
       "ends": "2031-06-11T09:00:00+08:00"
+    },
+    {
+      "id": "regular-2",
+      "transfer": "tr-133",
+      "resident": "r-41",
+      "institution": "接收院",
+      "fields": [
+        "daily_notes"
+      ],
+      "ends": "2031-06-10T09:00:00+08:00"
     }
   ],
   "requests": [
