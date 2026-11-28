@@ -1,0 +1,273 @@
+{
+  "receiving_staff": [
+    {
+      "id": "rs-1",
+      "issuer": "ward-id",
+      "subject": "ward-a-5",
+      "person": "clinical-1",
+      "unit": "A"
+    },
+    {
+      "id": "rs-2",
+      "issuer": "oncall-id",
+      "subject": "nurse-relief-5",
+      "person": "clinical-1",
+      "unit": "B"
+    },
+    {
+      "id": "rs-3",
+      "issuer": "ward-id",
+      "subject": "ward-b-9",
+      "person": "clinical-2",
+      "unit": "B"
+    },
+    {
+      "id": "rs-4",
+      "issuer": "ward-id",
+      "subject": "ward-b-8",
+      "person": "clinical-3",
+      "unit": "B"
+    }
+  ],
+  "staff_shifts": [
+    {
+      "id": "sh-1",
+      "account": "rs-1",
+      "institution": "接收院",
+      "starts": "2031-06-09T19:00:00+08:00",
+      "ends": "2031-06-10T04:00:00+08:00",
+      "suspended_at": "2031-06-09T22:30:00+08:00",
+      "filed_at": "2031-06-09T22:43:00+08:00"
+    },
+    {
+      "id": "sh-2",
+      "account": "rs-2",
+      "institution": "接收院",
+      "starts": "2031-06-09T19:00:00+08:00",
+      "ends": "2031-06-10T03:00:00+08:00",
+      "suspended_at": null,
+      "filed_at": "2031-06-07T09:00:00+08:00"
+    },
+    {
+      "id": "sh-3",
+      "account": "rs-3",
+      "institution": "接收院",
+      "starts": "2031-06-09T20:00:00+08:00",
+      "ends": "2031-06-10T04:00:00+08:00",
+      "suspended_at": null,
+      "filed_at": "2031-06-07T09:00:00+08:00"
+    },
+    {
+      "id": "sh-4",
+      "account": "rs-4",
+      "institution": "接收院",
+      "starts": "2031-06-09T20:00:00+08:00",
+      "ends": "2031-06-10T04:00:00+08:00",
+      "suspended_at": null,
+      "filed_at": "2031-06-07T09:00:00+08:00"
+    }
+  ],
+  "qualifications": [
+    {
+      "id": "q-cl-1",
+      "person": "clinical-1",
+      "scopes": [
+        "request",
+        "review"
+      ],
+      "starts": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-20T09:00:00+08:00"
+    },
+    {
+      "id": "q-cl-2",
+      "person": "clinical-2",
+      "scopes": [
+        "review"
+      ],
+      "starts": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-25T09:00:00+08:00"
+    },
+    {
+      "id": "q-cl-3",
+      "person": "clinical-3",
+      "scopes": [
+        "request"
+      ],
+      "starts": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-25T09:00:00+08:00"
+    }
+  ],
+  "transfers": [
+    {
+      "id": "tr-133",
+      "resident": "r-41",
+      "source": "社护院",
+      "receiving": "接收院",
+      "purpose": "urgent_intake",
+      "begins": "2031-06-09T22:01:00+08:00",
+      "ends": "2031-06-10T00:00:00+08:00"
+    },
+    {
+      "id": "tr-134",
+      "resident": "r-55",
+      "source": "社护院",
+      "receiving": "接收院",
+      "purpose": "scheduled",
+      "begins": "2031-06-10T09:00:00+08:00",
+      "ends": "2031-06-11T09:00:00+08:00"
+    }
+  ],
+  "transfer_changes": [
+    {
+      "id": "fix-tr",
+      "transfer": "tr-133",
+      "kind": "patient_corrected",
+      "resident": "r-42",
+      "effective_at": "2031-06-09T22:01:00+08:00",
+      "received_at": "2031-06-09T22:54:00+08:00"
+    }
+  ],
+  "record_versions": [
+    {
+      "id": "rec-01",
+      "resident": "r-41",
+      "data": {
+        "drug_flags": [
+          "合成标志A"
+        ],
+        "material_flags": [
+          "合成标志D"
+        ],
+        "daily_notes": [
+          "虚构日记条目"
+        ]
+      },
+      "contact_relay": "relay-11"
+    },
+    {
+      "id": "rec-03",
+      "resident": "r-42",
+      "data": {
+        "drug_flags": [
+          "合成标志C"
+        ],
+        "material_flags": [
+          "合成标志D"
+        ],
+        "daily_notes": [
+          "虚构日记条目"
+        ]
+      },
+      "contact_relay": "relay-12"
+    },
+    {
+      "id": "rec-08",
+      "resident": "r-55",
+      "data": {
+        "drug_flags": [
+          "合成标志B"
+        ],
+        "material_flags": []
+      },
+      "contact_relay": "relay-18"
+    }
+  ],
+  "disclosure_rules": [
+    {
+      "id": "rule-U",
+      "purpose": "urgent_intake",
+      "fields": [
+        "drug_flags",
+        "material_flags"
+      ],
+      "relay": true
+    },
+    {
+      "id": "rule-S",
+      "purpose": "scheduled",
+      "fields": [
+        "drug_flags"
+      ],
+      "relay": false
+    }
+  ],
+  "normal_grants": [
+    {
+      "id": "regular-1",
+      "transfer": "tr-134",
+      "resident": "r-55",
+      "institution": "接收院",
+      "fields": [
+        "drug_flags"
+      ],
+      "ends": "2031-06-11T09:00:00+08:00"
+    }
+  ],
+  "requests": [
+    {
+      "id": "u-1",
+      "transfer": "tr-133",
+      "requester": "rs-1",
+      "auth_at": "2031-06-09T22:08:00+08:00",
+      "fields": [
+        "drug_flags"
+      ],
+      "relay": true,
+      "use_ends": "2031-06-09T23:08:00+08:00"
+    },
+    {
+      "id": "u-2",
+      "transfer": "tr-133",
+      "requester": "rs-4",
+      "auth_at": "2031-06-09T22:40:00+08:00",
+      "fields": [
+        "material_flags",
+        "daily_notes"
+      ],
+      "relay": false,
+      "use_ends": "2031-06-09T23:40:00+08:00"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "au-1",
+      "request": "u-1",
+      "reviewer": "rs-2",
+      "fields": [
+        "drug_flags"
+      ],
+      "reviewed_at": "2031-06-09T22:11:00+08:00"
+    },
+    {
+      "id": "au-2",
+      "request": "u-1",
+      "reviewer": "rs-3",
+      "fields": [
+        "drug_flags"
+      ],
+      "reviewed_at": "2031-06-09T22:13:00+08:00"
+    },
+    {
+      "id": "au-3",
+      "request": "u-2",
+      "reviewer": "rs-3",
+      "fields": [
+        "material_flags"
+      ],
+      "reviewed_at": "2031-06-09T22:42:00+08:00"
+    }
+  ],
+  "released_fields": [
+    {
+      "id": "read-1",
+      "transfer": "tr-133",
+      "request": "u-1",
+      "resident": "r-41",
+      "record": "rec-01",
+      "fields": [
+        "drug_flags"
+      ],
+      "accepted_at": "2031-06-09T22:21:00+08:00"
+    }
+  ]
+}

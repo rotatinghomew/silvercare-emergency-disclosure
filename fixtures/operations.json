@@ -1,0 +1,20 @@
+{
+  "release-fields": {
+    "fields": [
+      "transfer",
+      "request",
+      "revision",
+      "resident",
+      "fields"
+    ],
+    "lost_replies": []
+  },
+  "relay-call": {
+    "fields": [
+      "transfer",
+      "request",
+      "relay"
+    ],
+    "lost_replies": []
+  }
+}
